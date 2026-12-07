@@ -1,0 +1,344 @@
+{
+ "r0_baseline_tta0": {
+  "run": "r0_baseline",
+  "config": "ResNet-34 baseline (flip aug)",
+  "acc": 95.52,
+  "sens": 93.9,
+  "spec": 96.56,
+  "f1": 94.24,
+  "auroc": 98.72,
+  "acc_ci": "[94.80, 96.18]",
+  "mcnemar_vs_base": "b=0, c=0, p=nan",
+  "per_fold_acc": [
+   95.98,
+   94.55,
+   95.55,
+   96.7,
+   94.83
+  ],
+  "fold_sd": 0.87
+ },
+ "r0_baseline_tta1": {
+  "run": "r0_baseline",
+  "config": "ResNet-34 baseline (flip aug) + 8-view TTA",
+  "acc": 96.18,
+  "sens": 94.04,
+  "spec": 97.55,
+  "f1": 95.06,
+  "auroc": 99.02,
+  "acc_ci": "[95.52, 96.76]",
+  "mcnemar_vs_base": "b=25, c=48, p=0.0095",
+  "per_fold_acc": [
+   96.13,
+   95.55,
+   96.13,
+   97.42,
+   95.69
+  ],
+  "fold_sd": 0.74
+ },
+ "r1_aug_tta0": {
+  "run": "r1_aug",
+  "config": "+ capsule-aware augmentation",
+  "acc": 95.06,
+  "sens": 92.72,
+  "spec": 96.56,
+  "f1": 93.62,
+  "auroc": 98.86,
+  "acc_ci": "[94.34, 95.75]",
+  "mcnemar_vs_base": "b=84, c=68, p=0.22",
+  "per_fold_acc": [
+   94.12,
+   95.27,
+   95.7,
+   95.7,
+   94.54
+  ],
+  "fold_sd": 0.71
+ },
+ "r1_aug_tta1": {
+  "run": "r1_aug",
+  "config": "+ capsule-aware augmentation + 8-view TTA",
+  "acc": 95.92,
+  "sens": 93.75,
+  "spec": 97.32,
+  "f1": 94.73,
+  "auroc": 99.21,
+  "acc_ci": "[95.24, 96.56]",
+  "mcnemar_vs_base": "b=55, c=69, p=0.24",
+  "per_fold_acc": [
+   94.98,
+   95.27,
+   96.41,
+   97.27,
+   95.69
+  ],
+  "fold_sd": 0.92
+ },
+ "r2_aug_mtl_tta0": {
+  "run": "r2_aug_mtl",
+  "config": "+ lesion-type auxiliary head",
+  "acc": 95.67,
+  "sens": 93.9,
+  "spec": 96.8,
+  "f1": 94.42,
+  "auroc": 98.84,
+  "acc_ci": "[94.95, 96.33]",
+  "mcnemar_vs_base": "b=72, c=77, p=0.74",
+  "per_fold_acc": [
+   94.98,
+   95.7,
+   95.98,
+   96.41,
+   95.26
+  ],
+  "fold_sd": 0.57
+ },
+ "r2_aug_mtl_tta1": {
+  "run": "r2_aug_mtl",
+  "config": "+ lesion-type auxiliary head + 8-view TTA",
+  "acc": 96.07,
+  "sens": 93.75,
+  "spec": 97.55,
+  "f1": 94.9,
+  "auroc": 99.21,
+  "acc_ci": "[95.41, 96.67]",
+  "mcnemar_vs_base": "b=53, c=72, p=0.11",
+  "per_fold_acc": [
+   95.27,
+   95.55,
+   96.13,
+   96.99,
+   96.41
+  ],
+  "fold_sd": 0.68
+ },
+ "r3_aug_mtl_attn_tta0": {
+  "run": "r3_aug_mtl_attn",
+  "config": "+ spatial-attention pooling",
+  "acc": 95.55,
+  "sens": 93.31,
+  "spec": 96.99,
+  "f1": 94.24,
+  "auroc": 98.98,
+  "acc_ci": "[94.83, 96.21]",
+  "mcnemar_vs_base": "b=72, c=73, p=1",
+  "per_fold_acc": [
+   95.84,
+   94.84,
+   95.12,
+   96.7,
+   95.26
+  ],
+  "fold_sd": 0.74
+ },
+ "r3_aug_mtl_attn_tta1": {
+  "run": "r3_aug_mtl_attn",
+  "config": "+ spatial-attention pooling + 8-view TTA",
+  "acc": 96.56,
+  "sens": 94.85,
+  "spec": 97.65,
+  "f1": 95.56,
+  "auroc": 99.24,
+  "acc_ci": "[95.90, 97.10]",
+  "mcnemar_vs_base": "b=45, c=81, p=0.0017",
+  "per_fold_acc": [
+   96.56,
+   95.55,
+   95.98,
+   97.7,
+   96.98
+  ],
+  "fold_sd": 0.84
+ },
+ "r4_full_320_tta0": {
+  "run": "r4_full_320",
+  "config": "+ native 320 px resolution",
+  "acc": 95.72,
+  "sens": 93.68,
+  "spec": 97.03,
+  "f1": 94.48,
+  "auroc": 99.13,
+  "acc_ci": "[95.09, 96.38]",
+  "mcnemar_vs_base": "b=66, c=73, p=0.61",
+  "per_fold_acc": [
+   95.41,
+   94.84,
+   96.13,
+   97.42,
+   94.83
+  ],
+  "fold_sd": 1.09
+ },
+ "r4_full_320_tta1": {
+  "run": "r4_full_320",
+  "config": "+ native 320 px resolution + 8-view TTA",
+  "acc": 96.21,
+  "sens": 94.41,
+  "spec": 97.36,
+  "f1": 95.11,
+  "auroc": 99.34,
+  "acc_ci": "[95.52, 96.81]",
+  "mcnemar_vs_base": "b=48, c=72, p=0.035",
+  "per_fold_acc": [
+   95.55,
+   95.27,
+   96.13,
+   98.57,
+   95.55
+  ],
+  "fold_sd": 1.35
+ },
+ "x1_aug_e30_tta0": {
+  "run": "x1_aug_e30",
+  "config": "x1_aug_e30",
+  "acc": 95.49,
+  "sens": 92.87,
+  "spec": 97.18,
+  "f1": 94.15,
+  "auroc": 98.94,
+  "acc_ci": "[94.78, 96.15]",
+  "mcnemar_vs_base": "b=72, c=71, p=1",
+  "per_fold_acc": [
+   94.69,
+   94.12,
+   95.98,
+   97.56,
+   95.11
+  ],
+  "fold_sd": 1.34
+ },
+ "x1_aug_e30_tta1": {
+  "run": "x1_aug_e30",
+  "config": "x1_aug_e30 + 8-view TTA",
+  "acc": 96.47,
+  "sens": 94.34,
+  "spec": 97.83,
+  "f1": 95.43,
+  "auroc": 99.23,
+  "acc_ci": "[95.84, 97.04]",
+  "mcnemar_vs_base": "b=42, c=75, p=0.0029",
+  "per_fold_acc": [
+   95.55,
+   96.13,
+   96.13,
+   98.42,
+   96.12
+  ],
+  "fold_sd": 1.12
+ },
+ "x2_baseline_seed1_tta0": {
+  "run": "x2_baseline_seed1",
+  "config": "x2_baseline_seed1",
+  "acc": 95.38,
+  "sens": 93.31,
+  "spec": 96.7,
+  "f1": 94.03,
+  "auroc": 98.72,
+  "acc_ci": "[94.66, 96.04]",
+  "mcnemar_vs_base": "b=72, c=67, p=0.73",
+  "per_fold_acc": [
+   94.98,
+   95.12,
+   95.84,
+   95.55,
+   95.4
+  ],
+  "fold_sd": 0.34
+ },
+ "x2_baseline_seed1_tta1": {
+  "run": "x2_baseline_seed1",
+  "config": "x2_baseline_seed1 + 8-view TTA",
+  "acc": 95.81,
+  "sens": 92.87,
+  "spec": 97.69,
+  "f1": 94.54,
+  "auroc": 99.13,
+  "acc_ci": "[95.09, 96.44]",
+  "mcnemar_vs_base": "b=54, c=64, p=0.41",
+  "per_fold_acc": [
+   94.84,
+   96.13,
+   95.12,
+   96.7,
+   96.26
+  ],
+  "fold_sd": 0.79
+ },
+ "x3_aug_mtl_attn_seed1_tta0": {
+  "run": "x3_aug_mtl_attn_seed1",
+  "config": "x3_aug_mtl_attn_seed1",
+  "acc": 96.01,
+  "sens": 93.6,
+  "spec": 97.55,
+  "f1": 94.82,
+  "auroc": 99.05,
+  "acc_ci": "[95.32, 96.64]",
+  "mcnemar_vs_base": "b=61, c=78, p=0.17",
+  "per_fold_acc": [
+   94.69,
+   95.84,
+   96.41,
+   97.99,
+   95.11
+  ],
+  "fold_sd": 1.29
+ },
+ "x3_aug_mtl_attn_seed1_tta1": {
+  "run": "x3_aug_mtl_attn_seed1",
+  "config": "x3_aug_mtl_attn_seed1 + 8-view TTA",
+  "acc": 96.21,
+  "sens": 94.04,
+  "spec": 97.6,
+  "f1": 95.09,
+  "auroc": 99.18,
+  "acc_ci": "[95.52, 96.81]",
+  "mcnemar_vs_base": "b=50, c=74, p=0.038",
+  "per_fold_acc": [
+   94.98,
+   95.55,
+   96.13,
+   98.28,
+   96.12
+  ],
+  "fold_sd": 1.25
+ },
+ "x4_baseline_320_tta0": {
+  "run": "x4_baseline_320",
+  "config": "x4_baseline_320",
+  "acc": 95.69,
+  "sens": 93.9,
+  "spec": 96.85,
+  "f1": 94.45,
+  "auroc": 98.88,
+  "acc_ci": "[95.03, 96.33]",
+  "mcnemar_vs_base": "b=66, c=72, p=0.67",
+  "per_fold_acc": [
+   95.55,
+   95.27,
+   95.84,
+   96.27,
+   95.55
+  ],
+  "fold_sd": 0.38
+ },
+ "x4_baseline_320_tta1": {
+  "run": "x4_baseline_320",
+  "config": "x4_baseline_320 + 8-view TTA",
+  "acc": 96.18,
+  "sens": 94.56,
+  "spec": 97.22,
+  "f1": 95.08,
+  "auroc": 99.16,
+  "acc_ci": "[95.52, 96.79]",
+  "mcnemar_vs_base": "b=48, c=71, p=0.043",
+  "per_fold_acc": [
+   95.7,
+   96.13,
+   95.84,
+   97.27,
+   95.98
+  ],
+  "fold_sd": 0.63
+ }
+}

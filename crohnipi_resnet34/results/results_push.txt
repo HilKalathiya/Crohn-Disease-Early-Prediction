@@ -1,0 +1,41 @@
+== single runs, tta0 ==
+r0_baseline              acc=95.52  sens=93.90  spec=96.56  auc=98.72  acc95CI [94.80, 96.18]
+r3_aug_mtl_attn          acc=95.55  sens=93.31  spec=96.99  auc=98.98  acc95CI [94.83, 96.21]
+x3_aug_mtl_attn_seed1    acc=96.01  sens=93.60  spec=97.55  auc=99.05  acc95CI [95.32, 96.64]
+p0_imnet_full_e30_s0     acc=96.07  sens=94.78  spec=96.89  auc=99.00  acc95CI [95.41, 96.67]
+p1_kc_full_e30_s0        acc=95.90  sens=94.93  spec=96.52  auc=99.12  acc95CI [95.21, 96.56]
+p2_kc_full_e30_s1        acc=95.90  sens=94.04  spec=97.08  auc=98.93  acc95CI [95.21, 96.53]
+p3_kc_full_e30_s2        acc=95.98  sens=95.74  spec=96.14  auc=99.15  acc95CI [95.32, 96.64]
+== single runs, tta1 ==
+r0_baseline              acc=96.18  sens=94.04  spec=97.55  auc=99.02  acc95CI [95.52, 96.76]
+r3_aug_mtl_attn          acc=96.56  sens=94.85  spec=97.65  auc=99.24  acc95CI [95.90, 97.10]
+x3_aug_mtl_attn_seed1    acc=96.21  sens=94.04  spec=97.60  auc=99.18  acc95CI [95.52, 96.81]
+p0_imnet_full_e30_s0     acc=96.56  sens=95.66  spec=97.13  auc=99.21  acc95CI [95.95, 97.10]
+p1_kc_full_e30_s0        acc=96.41  sens=95.51  spec=96.99  auc=99.20  acc95CI [95.78, 96.99]
+p2_kc_full_e30_s1        acc=96.21  sens=94.26  spec=97.46  auc=99.13  acc95CI [95.58, 96.81]
+p3_kc_full_e30_s2        acc=96.30  sens=95.74  spec=96.66  auc=99.27  acc95CI [95.67, 96.90]
+
+== KC seeds mean ± sd (TTA) ==
+acc=96.31±0.08  sens=95.17±0.65  spec=97.03±0.33  auc=99.20±0.06
+
+== KC ensemble of 3 seeds (TTA) ==
+ acc=96.58  sens=95.37  spec=97.36  auc=99.33  acc95CI [95.98, 97.16]
+per-fold acc: [np.float64(96.41), np.float64(95.7), np.float64(96.13), np.float64(98.28), np.float64(96.41)]
+
+== paired McNemar (TTA) ==
+r0 baseline -> KC ensemble: A-only=40 B-only=54 p=0.18
+previous best (r3+x3 ens) -> KC ensemble: A-only=28 B-only=32 p=0.699
+p0 ImageNet init -> p1 KC init (same seed): A-only=41 B-only=36 p=0.649
+
+sensitivity at paper specificity 95.24%: 97.13
+
+== per-lesion detection rate, KC ensemble ==
+N      n=2124  97.36
+E      n= 125  88.80
+O      n= 149  91.95
+AU     n= 251  93.23
+U3-10  n= 408  95.83
+U>10   n= 297  99.66
+S      n= 130  98.46
+
+errors: 119 by true label: 56 normals called lesion; {'N': np.int64(56), 'U3-10': np.int64(17), 'AU': np.int64(17), 'E': np.int64(14), 'O': np.int64(12), 'S': np.int64(2), 'U>10': np.int64(1)}

@@ -53,3 +53,25 @@ desktop.ini
 
 # Docker helper logs
 /app/docker_*_log.txt
+
+# ---------------------------------------------------------------------------
+# crohnipi_resnet34/ (paper code): only code, README and metric tables are pushed
+# ---------------------------------------------------------------------------
+/crohnipi_resnet34/cache/
+/crohnipi_resnet34/weights/
+/crohnipi_resnet34/data/
+/crohnipi_resnet34/report_figs/
+/crohnipi_resnet34/code/runs/
+/crohnipi_resnet34/code/cache/
+/crohnipi_resnet34/code/weights/
+/crohnipi_resnet34/**/*.pth
+/crohnipi_resnet34/**/*.ckpt
+/crohnipi_resnet34/**/*.npy
+/crohnipi_resnet34/**/*.npz
+/crohnipi_resnet34/**/oof_export.zip
+/crohnipi_resnet34/**/logs_*.txt
+# never pushed: datasets, MIMIC work, private documents, secrets
+*.parquet
+mimic_onset/
+.env
+*.env

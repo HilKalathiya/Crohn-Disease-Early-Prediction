@@ -1,0 +1,11 @@
+# Package versions installed on the training PC (read from the environment on 2026-12-06; nothing was installed for this file).
+# Python 3.12.5, Windows 11, NVIDIA RTX 3050 4 GB, CUDA 13.0 builds of PyTorch.
+torch==2.14.1
+torchvision==0.29.0
+timm==1.0.31
+numpy==2.2.6
+pandas==2.2.3
+pillow==13.0.0
+scikit-learn==1.6.0
+scipy==1.13.1
+matplotlib  # figures only (heatmaps.py, make_figs_paper.py)
