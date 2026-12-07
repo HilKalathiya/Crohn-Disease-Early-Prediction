@@ -1,0 +1,13 @@
+{
+ "name": "x1_aug_e30",
+ "aug": "capsule",
+ "mtl": 0,
+ "attn": 0,
+ "res": 224,
+ "epochs": 30,
+ "folds": "1,2,3,4,5",
+ "seed": 0,
+ "ls": 0.0,
+ "limit": 0,
+ "amp": "fp16"
+}

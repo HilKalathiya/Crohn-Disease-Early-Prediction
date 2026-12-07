@@ -1,0 +1,15 @@
+{
+ "name": "p1_kc_full_e30_s0",
+ "aug": "capsule",
+ "mtl": 1,
+ "attn": 1,
+ "res": 224,
+ "epochs": 30,
+ "folds": "4,5",
+ "seed": 0,
+ "ls": 0.0,
+ "limit": 0,
+ "amp": "fp16",
+ "init": "kc",
+ "ema": 0.998
+}

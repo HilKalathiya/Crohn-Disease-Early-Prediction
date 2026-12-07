@@ -1,0 +1,13 @@
+{
+ "name": "r4_full_320",
+ "aug": "capsule",
+ "mtl": 1,
+ "attn": 1,
+ "res": 320,
+ "epochs": 15,
+ "folds": "1,2,3,4,5",
+ "seed": 0,
+ "ls": 0.0,
+ "limit": 0,
+ "amp": "fp16"
+}

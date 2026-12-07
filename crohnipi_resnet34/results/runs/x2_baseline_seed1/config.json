@@ -1,0 +1,13 @@
+{
+ "name": "x2_baseline_seed1",
+ "aug": "flip",
+ "mtl": 0,
+ "attn": 0,
+ "res": 224,
+ "epochs": 15,
+ "folds": "1,2,3,4,5",
+ "seed": 1,
+ "ls": 0.0,
+ "limit": 0,
+ "amp": "fp16"
+}

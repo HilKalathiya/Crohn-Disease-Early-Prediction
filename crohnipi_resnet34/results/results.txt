@@ -1,0 +1,20 @@
+            run                                     config   acc  sens  spec    f1  auroc         acc_ci      mcnemar_vs_base
+    r0_baseline              ResNet-34 baseline (flip aug) 95.52 93.90 96.56 94.24  98.72 [94.80, 96.18]      b=0, c=0, p=nan
+    r0_baseline ResNet-34 baseline (flip aug) + 8-view TTA 96.18 94.04 97.55 95.06  99.02 [95.52, 96.76] b=25, c=48, p=0.0095
+         r1_aug               + capsule-aware augmentation 95.06 92.72 96.56 93.62  98.86 [94.34, 95.75]   b=84, c=68, p=0.22
+         r1_aug  + capsule-aware augmentation + 8-view TTA 95.92 93.75 97.32 94.73  99.21 [95.24, 96.56]   b=55, c=69, p=0.24
+     r2_aug_mtl               + lesion-type auxiliary head 95.67 93.90 96.80 94.42  98.84 [94.95, 96.33]   b=72, c=77, p=0.74
+     r2_aug_mtl  + lesion-type auxiliary head + 8-view TTA 96.07 93.75 97.55 94.90  99.21 [95.41, 96.67]   b=53, c=72, p=0.11
+r3_aug_mtl_attn                + spatial-attention pooling 95.55 93.31 96.99 94.24  98.98 [94.83, 96.21]      b=72, c=73, p=1
+r3_aug_mtl_attn   + spatial-attention pooling + 8-view TTA 96.56 94.85 97.65 95.56  99.24 [95.90, 97.10] b=45, c=81, p=0.0017
+    r4_full_320                 + native 320 px resolution 95.72 93.68 97.03 94.48  99.13 [95.09, 96.38]   b=66, c=73, p=0.61
+    r4_full_320    + native 320 px resolution + 8-view TTA 96.21 94.41 97.36 95.11  99.34 [95.52, 96.81]  b=48, c=72, p=0.035
+
+best: r3_aug_mtl_attn_tta1
+N      n=2124  baseline= 96.56  ours= 97.65
+E      n= 125  baseline= 86.40  ours= 88.80
+O      n= 149  baseline= 91.95  ours= 90.60
+AU     n= 251  baseline= 91.24  ours= 92.43
+U3-10  n= 408  baseline= 94.85  ours= 95.10
+U>10   n= 297  baseline= 98.32  ours= 99.66
+S      n= 130  baseline= 95.38  ours= 98.46

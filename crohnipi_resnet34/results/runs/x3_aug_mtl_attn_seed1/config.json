@@ -1,0 +1,13 @@
+{
+ "name": "x3_aug_mtl_attn_seed1",
+ "aug": "capsule",
+ "mtl": 1,
+ "attn": 1,
+ "res": 224,
+ "epochs": 15,
+ "folds": "1,2,3,4,5",
+ "seed": 1,
+ "ls": 0.0,
+ "limit": 0,
+ "amp": "fp16"
+}
